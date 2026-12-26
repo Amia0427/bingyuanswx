@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>期末复习总览中心 · 病原生物学复习手册</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page-id="index" data-part="home">
+  <aside id="sidebar" class="sidebar"></aside>
+  <header id="topbar" class="topbar"></header>
+
+  <main class="main-content">
+    <div class="content-inner">
+
+      <!-- 1. 总览 Hero 与期末考试结构权重 -->
+      <header class="chapter-hero">
+        <span class="chapter-part-tag">《病原生物学》期末闭卷复习总览中心 · 零依赖离线直开</span>
+        <h1>病原生物学 · 期末闭卷复习手册</h1>
+        <div class="chapter-meta">
+          <span>📝 考核结构：闭卷笔试终结性评价 <strong>60%</strong> + 形成性评价 <strong>40%</strong></span>
+          <span>⚖️ 闭卷合卷权重：<strong>医学寄生虫学 40%</strong>（12 学时）+ <strong>医学微生物学 60%</strong>（20 学时）</span>
+          <span>⏱ 总学时 / 学分：32 学时 / 2 学分</span>
+          <span>✅ 防幻觉审计：16 章 <strong>0 P0 / 0 P1</strong> 全数签发</span>
+        </div>
+        <p class="chapter-lead">
+          全站基于 2021 版《病原生物学教学大纲》与 2026 授课课件（810 页/张原件、152 张目视核验实图）忠实编写，共收录 <strong>110 个核心知识点</strong>、<strong>852 处背诵遮罩词</strong>、<strong>96 条章节易错辨析</strong>（另附全书 TOP 30 易混红黑榜）与 <strong>191 道交互自测题</strong>。支持 <code>file://</code> 本地双击离线运行，进度与错题自动存于本机浏览器。
+        </p>
+
+        <div class="radar-grid" style="margin-top:1rem;">
+          <div class="radar-tier">
+            <strong><span class="badge badge-master">第一篇 · 占卷面 40%</span></strong>
+            <ul>
+              <li>医学寄生虫学（p01–p06，共 6 章 · 12 学时）</li>
+              <li>40 知识点 / 331 挖空 / 37 易错 / 69 题 / 60 图</li>
+              <li>重点攻克生活史感染期、致病阶段、诊断与选药</li>
+            </ul>
+          </div>
+          <div class="radar-tier">
+            <strong><span class="badge badge-familiar">第二篇 · 属 60% 大块</span></strong>
+            <ul>
+              <li>细菌、四体与真菌（m01–m07，共 7 章 · 13 学时）</li>
+              <li>47 知识点 / 370 挖空 / 41 易错 / 82 题 / 70 图</li>
+              <li>重点攻克细胞壁/毒素/基因转移/常见菌/四体/真菌</li>
+            </ul>
+          </div>
+          <div class="radar-tier">
+            <strong><span class="badge badge-hard">第三篇 · 属 60% 大块</span></strong>
+            <ul>
+              <li>医学病毒学（m08–m10，共 3 章 · 7 学时）</li>
+              <li>23 知识点 / 151 挖空 / 18 易错 / 40 题 / 22 图</li>
+              <li>重点攻克包膜/干扰素/流感/HIV/乙肝两对半与五型肝炎</li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <!-- 2. 全书复习打卡仪表盘（由 app.js 自动渲染统计卡片与进度条） -->
+      <section aria-label="全书复习打卡仪表盘">
+        <div id="home-progress-dashboard"></div>
+      </section>
+
+      <!-- 3. 全站离线极速搜索框 -->
+      <section class="global-search-card" id="global-search">
+        <h2 style="margin:0 0 0.65rem;font-size:1.12rem;color:var(--accent);">🔍 全站离线极速检索（覆盖全书 17 页知识点、易错点与 3 分钟速记）</h2>
+        <div class="global-search-input-row">
+          <input
+            type="search"
+            id="global-search-input"
+            class="global-search-input"
+            placeholder="输入任意关键词即时搜索，如：乙肝、囊尾蚴、外斐反应、SPA、再燃、钩虫、干扰素..."
+            aria-label="全站离线搜索"
+          >
+        </div>
+        <div class="filter-chips" style="margin-bottom:0.35rem;">
+          <button type="button" class="filter-chip is-active" data-global-part="all">全部篇目</button>
+          <button type="button" class="filter-chip" data-global-part="parasite">第一篇 · 寄生虫</button>
+          <button type="button" class="filter-chip" data-global-part="bacteria">第二篇 · 细菌/四体/真菌</button>
+          <button type="button" class="filter-chip" data-global-part="virus">第三篇 · 医学病毒</button>
+          <button type="button" class="filter-chip" data-global-part="summary">第四篇 · 速查总表</button>
+        </div>
+        <div id="global-search-results" class="search-results-list"></div>
+      </section>
+
+      <!-- 4. 四大篇 17 张章节导航卡 -->
+      <section id="part-parasite">
+        <h2 style="margin:1.4rem 0 0.3rem;font-size:1.22rem;color:var(--color-parasite);">
+          第一篇 · 医学寄生虫学（6 章 · 12 学时 · 占期末 40%）
+        </h2>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="p01-zonglun.html" data-part="parasite" data-chapter-id="p01">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">2 学时</span>
+                <span class="badge badge-master">总论基础</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第1章 寄生虫学总论</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">四大宿主判定、带虫免疫 vs 伴随免疫、寄生虫感染状态、流行三环节与三特点。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">6 知识点 · 10 题 · 7 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="p02-yuanchong.html" data-part="parasite" data-chapter-id="p02">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">3 学时</span>
+                <span class="badge badge-supplement">含课纲补充</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第2章 医学原虫</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">疟原虫周期/再燃与复发、阴道毛滴虫自净作用；补充阿米巴、贾第虫、弓形虫、利什曼。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">9 知识点 · 12 题 · 10 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="p03-xichong.html" data-part="parasite" data-chapter-id="p03">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">2 学时</span>
+                <span class="badge badge-supplement">含课纲补充</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第3章 医学吸虫</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">肝吸虫次级胆管、日本血吸虫 SEA 与虫卵肉芽肿及分期诊断；补充卫氏/斯氏肺吸虫、姜片虫。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">8 知识点 · 12 题 · 12 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="p04-taochong.html" data-part="parasite" data-chapter-id="p04">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">2 学时</span>
+                <span class="badge badge-supplement">含课纲补充</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第4章 医学绦虫</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">猪带 vs 牛带形态与囊尾蚴病、孕节压片；补充圆叶/假叶目、细粒棘球绦虫、曼氏迭宫绦虫。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">6 知识点 · 12 题 · 12 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="p05-xianchong.html" data-part="parasite" data-chapter-id="p05">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">2 学时</span>
+                <span class="badge badge-supplement">含课纲补充</span>
+                <span class="badge badge-key">蛲虫差异</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第5章 医学线虫</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">蛔虫肺部移行与钻孔急症、蛲虫夜间肛周产卵（课件精讲·课纲未列）；补充十二指肠/美洲钩虫。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">5 知识点 · 12 题 · 10 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="p06-jiezhi.html" data-part="parasite" data-chapter-id="p06">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">1 学时</span>
+                <span class="badge badge-supplement">含细目补充</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第6章 医学节肢动物</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">昆虫纲 vs 蛛形纲、生物性传播四型、蚊/蝇/蚤/虱/蜱/四螨传病与寄生虫全篇总结。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">6 知识点 · 11 题 · 9 图</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="part-bacteria">
+        <h2 style="margin:1.4rem 0 0.3rem;font-size:1.22rem;color:var(--color-bacteria);">
+          第二篇 · 细菌、四体与真菌（7 章 · 13 学时 · 属微生物 60% 大块）
+        </h2>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="m01-xujun-xingtai.html" data-part="bacteria" data-chapter-id="m01">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">3 学时</span>
+                <span class="badge badge-master">核心必考</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第7章 绪论与细菌形态结构</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">三类八种微生物、G+ vs G- 细胞壁与 LPS、L 型菌、四大特殊结构与革兰染色四步。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">8 知识点 · 12 题 · 16 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="m02-xijun-shengli.html" data-part="bacteria" data-chapter-id="m02">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">1 学时</span>
+                <span class="badge badge-key">高频考点</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第8章 细菌的生理</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">生长条件与厌氧菌机制、生长曲线（对数/稳定期）、三大生化反应、六大合成产物（热原质）。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">6 知识点 · 11 题 · 8 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="m03-xijun-yichuan.html" data-part="bacteria" data-chapter-id="m03">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">1.5 学时</span>
+                <span class="badge badge-hard">重难点</span>
+                <span class="badge badge-supplement">含转座子补充</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第9章 细菌的遗传与变异</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">质粒特性与 F/R/Vi/Col 质粒、毒性 vs 温和噬菌体、四大基因转移重组（转化/接合/转导/溶原转换）。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">6 知识点 · 11 题 · 13 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="m04-xijun-ganran.html" data-part="bacteria" data-chapter-id="m04">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">1.5 学时</span>
+                <span class="badge badge-master">核心必考</span>
+                <span class="badge badge-supplement">含免疫补充</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第10章 细菌的感染与致病机制</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">正常菌群/条件致病菌/医院感染、全身感染五型辨析、外毒素 vs 内毒素、抗感染免疫。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">6 知识点 · 12 题 · 4 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="m05-changjian-xijun.html" data-part="bacteria" data-chapter-id="m05">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">3 学时</span>
+                <span class="badge badge-master">核心必考</span>
+                <span class="badge badge-supplement">含志贺四群/KIA</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第11章 常见病原性细菌</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">金葡菌 SPA/凝固酶/MRSA、淋球菌娇嫩培养、5 组致病性大肠杆菌、志贺菌无鞭毛与检查。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">8 知识点 · 15 题 · 12 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="m06-siti.html" data-part="bacteria" data-chapter-id="m06">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">2 学时</span>
+                <span class="badge badge-hard">重难点</span>
+                <span class="badge badge-supplement">含 TPPA/恙螨</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第12章 四体（支/螺/立/衣）</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">支原体 vs L 型、钩体/梅毒血清学、立克次体外斐 OX19/OXK、衣原体 EB/RB 与汤飞凡思政。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">7 知识点 · 11 题 · 9 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="m07-zhenjun.html" data-part="bacteria" data-chapter-id="m07">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">1 学时</span>
+                <span class="badge badge-key">高频对比</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第13章 医学真菌</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">真菌孢子 vs 细菌芽胞、沙保弱三低三高与三大菌落、致病五类、白假丝酵母菌 vs 新型隐球菌。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">6 知识点 · 10 题 · 8 图</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="part-virus">
+        <h2 style="margin:1.4rem 0 0.3rem;font-size:1.22rem;color:var(--color-virus);">
+          第三篇 · 医学病毒学（3 章 · 7 学时 · 属微生物 60% 大块）
+        </h2>
+        <div class="chapter-grid">
+          <a class="chapter-card" href="m08-bingdu-zonglun.html" data-part="virus" data-chapter-id="m08">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">3 学时</span>
+                <span class="badge badge-master">核心必考</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第14章 病毒的基本性状与感染免疫</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">有膜 vs 无膜抵抗力、增殖周期、顿挫/缺陷/干扰、垂直传播、持续感染三型、干扰素特点。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">9 知识点 · 14 题 · 12 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="m09-liugan-hiv.html" data-part="virus" data-chapter-id="m09">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">2 学时</span>
+                <span class="badge badge-hard">重难点</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第15章 流感病毒与 HIV</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">流感 HA/NA 与抗原漂移/转换；HIV gp120/gp41/p24、CD4+ T 靶细胞、ELISA+WB 与 RT-PCR。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">6 知识点 · 13 题 · 7 图</div>
+            </div>
+          </a>
+
+          <a class="chapter-card" href="m10-ganyan.html" data-part="virus" data-chapter-id="m10">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-slide">2 学时</span>
+                <span class="badge badge-master">超级重点</span>
+                <span class="badge badge-supplement">含课纲补充</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1rem;">第16章 肝炎病毒</h3>
+              <p style="margin:0;font-size:0.84rem;color:var(--text-muted);">HBV Dane 颗粒、中和抗体、乙肝两对半真单判读与母婴阻断；补充 HAV/HCV/HDV/HEV 全景表。</p>
+              <div style="margin-top:0.45rem;font-size:0.76rem;color:var(--text-soft);">8 知识点 · 13 题 · 3 图</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="part-summary">
+        <h2 style="margin:1.4rem 0 0.3rem;font-size:1.22rem;color:var(--color-summary);">
+          第四篇 · 全书跨章横向速查总表与红黑榜（1 页 · 综合冲刺）
+        </h2>
+        <div class="chapter-grid" style="grid-template-columns:1fr;">
+          <a class="chapter-card" href="summary-master.html" data-part="summary" data-chapter-id="summary">
+            <div>
+              <div class="kp-badges" style="margin-bottom:0.45rem;">
+                <span class="badge badge-key">考前冲刺神器</span>
+                <span class="badge badge-master">全书横向打通</span>
+                <span class="badge badge-supplement">显式标注补充</span>
+              </div>
+              <h3 style="margin:0 0 0.35rem;font-size:1.08rem;">全书跨章横向速查总表与易混红黑榜（summary-master.html）</h3>
+              <p style="margin:0;font-size:0.88rem;color:var(--text-muted);">
+                内含 6 大高密度速查模块：① 16 大核心寄生虫全景大对比表；② 医学节肢动物传病总表；③ 细菌学核心鉴别总表；④ 四体与医学真菌一表通；⑤ 医学病毒学与五型肝炎速查表；⑥ 全书闭卷高频易混概念 TOP 30 红黑榜 + 3 分钟终极冲刺清单（全页支持 <code>R</code> 键背诵遮罩与 A4 打印）。
+              </p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. 00-课纲 vs 2026 课件差异总览表 -->
+      <section class="global-search-card" id="syllabus-diff">
+        <div class="kp-header">
+          <div class="kp-title-wrap">
+            <h2>📋 《00-课纲 vs 2026 课件》差异总览表（防漏考 · 防偏题）</h2>
+            <div class="kp-badges">
+              <span class="badge badge-supplement">课纲补充清册</span>
+              <span class="badge badge-key">蛲虫反向差异</span>
+            </div>
+          </div>
+        </div>
+        <div class="kp-body">
+          <p>
+            经逐页比对《2021 版教学大纲（00-课纲.md）》与 2026 年全部授课课件（01–08 MD），以下内容存在<strong>课纲列出但课件未精讲</strong>（已按教材权威标准写入对应章节的 <code>.supplement-block</code> 虚线隔离框，并支持顶栏一键显隐）或<strong>课件精讲但课纲未列</strong>的双向差异，复习时请重点核查：
+          </p>
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>差异类型</th>
+                  <th>所属章节</th>
+                  <th>具体虫种 / 病毒 / 知识点</th>
+                  <th>课纲要求层次</th>
+                  <th>复习处理方式与直达入口</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="badge badge-supplement">课纲有 · 课件无</span></td>
+                  <td>第2章 医学原虫</td>
+                  <td>溶组织内阿米巴（含结肠内/自由生活阿米巴鉴别）、蓝氏贾第鞭毛虫、刚地弓形虫、杜氏利什曼原虫</td>
+                  <td>前三者<span class="badge badge-master">掌握</span><br>利什曼<span class="badge badge-know">了解</span></td>
+                  <td><a href="p02-yuanchong.html#kp-p02-6">阿米巴</a> · <a href="p02-yuanchong.html#kp-p02-7">贾第虫</a> · <a href="p02-yuanchong.html#kp-p02-8">弓形虫</a> · <a href="p02-yuanchong.html#kp-p02-9">利什曼</a>（4 卡全隔离）</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-supplement">课纲有 · 课件无</span></td>
+                  <td>第3章 医学吸虫</td>
+                  <td>肺吸虫（卫氏并殖吸虫 vs 斯氏狸殖吸虫）、布氏姜片吸虫</td>
+                  <td><span class="badge badge-master">掌握</span></td>
+                  <td><a href="p03-xichong.html#kp-p03-7">肺吸虫对比</a> · <a href="p03-xichong.html#kp-p03-8">布氏姜片吸虫</a>（2 卡全隔离）</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-supplement">课纲有 · 课件无</span></td>
+                  <td>第4章 医学绦虫</td>
+                  <td>中绦期 / 囊状蚴 vs 实体蚴 / 圆叶目 vs 假叶目、细粒棘球绦虫（包虫病）、曼氏迭宫绦虫（裂头蚴病）</td>
+                  <td><span class="badge badge-master">掌握</span>（含难点）</td>
+                  <td><a href="p04-taochong.html#kp-p04-1">圆叶/假叶目</a> · <a href="p04-taochong.html#kp-p04-5">细粒棘球</a> · <a href="p04-taochong.html#kp-p04-6">曼氏迭宫</a></td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-supplement">课纲有 · 课件无</span></td>
+                  <td>第5章 医学线虫</td>
+                  <td>钩虫（十二指肠钩虫与美洲钩虫：口囊/虫卵/肺移行/缺铁性贫血机制/饱和盐水浮聚法）</td>
+                  <td><span class="badge badge-master">掌握</span>（重点难点）</td>
+                  <td><a href="p05-xianchong.html#kp-p05-5">钩虫精讲补充卡</a>（<code>.supplement-block</code> 隔离）</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-key">课件精讲 · 课纲未列</span></td>
+                  <td>第5章 医学线虫</td>
+                  <td><strong>蠕形住肠线虫（蛲虫）</strong>：2021 课纲未列，但 2026 课件 P46–64 及 P06 总结均作核心重点并设难点题</td>
+                  <td>课件<span class="badge badge-master">重点精讲</span></td>
+                  <td><a href="p05-xianchong.html#kp-p05-4">蛲虫精讲卡</a>（显式标注差异提醒，<strong>强烈建议熟练掌握</strong>）</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-supplement">课纲细目补充</span></td>
+                  <td>第6章 节肢动物</td>
+                  <td>生物性传播四型、按/库/伊三蚊属精确传病表、蝇机械传病习性、疥螨针挑/刮片诊治</td>
+                  <td><span class="badge badge-master">掌握</span></td>
+                  <td><a href="p06-jiezhi.html#kp-p06-1">传播四型</a> · <a href="p06-jiezhi.html#kp-p06-2">三蚊属</a> · <a href="p06-jiezhi.html#kp-p06-3">蝇习性</a> · <a href="p06-jiezhi.html#kp-p06-5">疥螨诊治</a></td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-supplement">课纲细目补充</span></td>
+                  <td>第9–12章 细菌/四体</td>
+                  <td>转座子（m03）、抗胞外菌/胞内菌/外毒素免疫（m04）、志贺菌四群与 KIA（m05）、梅毒 TPPA 与恙螨媒介（m06）</td>
+                  <td><span class="badge badge-familiar">熟悉</span> / <span class="badge badge-know">了解</span></td>
+                  <td><a href="m03-xijun-yichuan.html#kp-m03-4">m03</a> · <a href="m04-xijun-ganran.html#kp-m04-6">m04</a> · <a href="m05-changjian-xijun.html#kp-m05-8">m05</a> · <a href="m06-siti.html#kp-m06-7">m06</a></td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-supplement">课纲有 · 课件无</span></td>
+                  <td>第16章 肝炎病毒</td>
+                  <td>甲型（HAV）、丙型（HCV）、丁型（HDV）、戊型（HEV）肝炎病毒及五型肝炎全景鉴别总表（课件仅精讲 HBV）</td>
+                  <td><span class="badge badge-familiar">熟悉</span> / <span class="badge badge-master">重点对比</span></td>
+                  <td><a href="m10-ganyan.html#kp-m10-6">HAV/HEV</a> · <a href="m10-ganyan.html#kp-m10-7">HCV/HDV</a> · <a href="m10-ganyan.html#kp-m10-8">五型总表</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. 防幻觉审查通过状态卡 -->
+      <section class="global-search-card" id="audit-status">
+        <div class="kp-header">
+          <div class="kp-title-wrap">
+            <h2>🛡️ 防幻觉与知识点独立审查通过状态卡</h2>
+            <div class="kp-badges">
+              <span class="badge badge-master" style="background:var(--ok-bg);color:var(--ok);border-color:var(--ok-border);">16/16 章 0 P0 / 0 P1</span>
+              <span class="badge badge-slide">编审严格分离</span>
+              <span class="badge badge-slide">100% 自动化校验 PASS</span>
+            </div>
+          </div>
+        </div>
+        <div class="kp-body">
+          <div class="callout callout-tip">
+            <span class="callout-title">✅ 四重防幻觉质控防线全数验收通过</span>
+            ① <strong>来源隔离与行内溯源</strong>（所有课件原文标页码，课纲补充统一以 <code>.supplement-block</code> 隔离）；
+            ② <strong>编审分离独立核验</strong>（由 <code>verifier-para</code> 与 <code>verifier-micro</code> 两位独立审查员逐章对照 MD 原件执行 C1–C7 七维核查）；
+            ③ <strong>关键配图 100% 目视核图</strong>（寄生虫 60 图全检 + 微生物多图高危页目视核图，初审发现的 4 项微生物错图/颠倒图已全部修复复核清零）；
+            ④ <strong>自动化全站契约校验</strong>（UTF-8 无乱码、零断链、零缺图、零外链 CDN、自测题 <code>data-answer</code> 100% 合法）。
+          </div>
+
+          <div class="dashboard-grid" style="margin-top:0.85rem;margin-bottom:0.6rem;">
+            <div class="stat-card">
+              <div class="stat-label">分章审查覆盖率</div>
+              <div class="stat-value" style="color:var(--ok);">16 / 16</div>
+              <div class="stat-label">最终缺陷：0 P0 · 0 P1</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">全书核心知识点 / 挖空</div>
+              <div class="stat-value">110 / 852</div>
+              <div class="stat-label">寄生虫 40 · 微生物 70</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">交互自测题 / 实证插图</div>
+              <div class="stat-value">191 / 152</div>
+              <div class="stat-label">答案零矛盾 · 插图零断链</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">初审缺陷复核清零</div>
+              <div class="stat-value" style="color:var(--ok);">6 P1 + 1 P2</div>
+              <div class="stat-label">全部闭环修复（另清 2 处冗余标签）</div>
+            </div>
+          </div>
+
+          <p style="margin:0.5rem 0 0;font-size:0.88rem;color:var(--text-muted);">
+            📄 完整 16 章核验明细表、缺陷修复闭环记录与自动化校验结果已归档于 <a href="AUDIT_REPORT.md"><strong>AUDIT_REPORT.md</strong>（《病原生物学》期末复习资料防幻觉与知识点审查报告）</a>。
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- 严格使用普通 script 按序引入：nav-data -> search-index -> app（零 CDN / fetch / ESM） -->
+  <script src="assets/nav-data.js"></script>
+  <script src="assets/search-index.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

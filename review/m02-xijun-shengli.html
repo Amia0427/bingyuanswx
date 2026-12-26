@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第8章 细菌的生理 · 病原生物学复习手册</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page-id="m02" data-part="bacteria">
+  <aside id="sidebar" class="sidebar"></aside>
+  <header id="topbar" class="topbar"></header>
+
+  <main class="main-content">
+    <div class="content-inner">
+
+      <!-- 1. 章节头图 -->
+      <header class="chapter-hero">
+        <span class="chapter-part-tag">第二篇 · 细菌、四体与真菌（属微生物 60% 大块）</span>
+        <h1>第8章 细菌的生理</h1>
+        <div class="chapter-meta">
+          <span>⏱ 课纲学时：1 学时</span>
+          <span>📄 依据：课件 07-细菌学 S86–S116 · 00-课纲 P16</span>
+          <span>📌 快捷键：<code>R</code> 背诵遮罩 · <code>S</code> 显隐溯源</span>
+        </div>
+        <p class="chapter-lead">
+          本章系统梳理细菌的理化性状、生长繁殖四大条件（重点掌握气体分类及专性厌氧菌“饿死+毒死”机制）、二分裂代时与群体生长曲线四期、三大经典生化反应、六大合成代谢产物、人工培养基与分类命名法。
+        </p>
+      </header>
+
+      <!-- 2. 考纲雷达 -->
+      <section class="syllabus-radar" id="syllabus">
+        <h2>🎯 本章考纲雷达与命题重点</h2>
+        <div class="radar-grid">
+          <div class="radar-tier">
+            <strong><span class="badge badge-master">掌握</span> 核心必考</strong>
+            <ul>
+              <li>细菌生长繁殖的四大条件（营养、pH、温度、气体环境）</li>
+              <li>三大生化反应（糖发酵、吲哚、H<sub>2</sub>S 试验）的原理、结果与意义</li>
+              <li>细菌合成代谢产物的 6 大种类（尤重热原质）</li>
+            </ul>
+          </div>
+          <div class="radar-tier">
+            <strong><span class="badge badge-familiar">熟悉</span> 高频配伍</strong>
+            <ul>
+              <li>按氧气要求划分的 4 类细菌及专性厌氧菌厌氧生长机制</li>
+              <li>细菌个体二分裂与代时（含产气荚膜梭菌/结核分枝杆菌）</li>
+              <li>细菌群体生长曲线四期特征与意义</li>
+            </ul>
+          </div>
+          <div class="radar-tier">
+            <strong><span class="badge badge-know">了解</span> 概念识记</strong>
+            <ul>
+              <li>细菌理化性状、营养类型与能量代谢</li>
+              <li>培养基分类、接种法及三类培养基生长现象</li>
+              <li>细菌分类层次、血清型（O157:H7）与双名法命名</li>
+            </ul>
+          </div>
+        </div>
+        <p class="radar-note">
+          <strong>命题提示：</strong>本章虽然仅 1 学时，但考点极集中！<strong>专性厌氧菌两套缺酶机制</strong>、<strong>生长曲线对数期 vs 稳定期</strong>、<strong>糖发酵/吲哚/H<sub>2</sub>S 试验底物与阳性颜色</strong>、<strong>热原质本质（LPS）与耐高温特点</strong>及<strong>六大合成代谢产物排除题（注意“抗毒素”不是细菌产物！）</strong>几乎必考。
+          <span class="source-tag">来源：00-课纲.md P16 · 课件 07-细菌学 S86-116</span>
+        </p>
+      </section>
+
+      <!-- 知识点 1：细菌理化性状 -->
+      <section class="kp-card" id="kp-m02-1" data-kp-id="m02-kp1" data-level="know" data-priority="normal" data-source-type="slide">
+        <div class="kp-header">
+          <div class="kp-title-wrap">
+            <h2>1. 细菌的理化性状</h2>
+            <div class="kp-badges">
+              <span class="badge badge-know">了解</span>
+              <span class="badge badge-slide">课件原文</span>
+            </div>
+          </div>
+        </div>
+        <div class="kp-body">
+          <ul>
+            <li><strong>化学组成：</strong>一般成分包括水、无机盐、蛋白质、糖类、脂质和核酸（与其他细胞生物类似）；细菌特有成分包括<span class="cloze">肽聚糖、胞壁酸</span>等。</li>
+            <li><strong>五大物理性状：</strong>
+              <ol>
+                <li><strong>半透明：</strong>菌悬液呈混浊状，可用<strong>比浊法/分光光度计</strong>估算细菌数量。</li>
+                <li><strong>相对表面积大：</strong>菌体小、比表面积大，利于营养吸收与代谢旺盛。</li>
+                <li><strong>生理条件下带负电：</strong>因细菌等电点（pI）低于生理 pH（G<sup>+</sup> 菌 pI 为 <span class="cloze">pH 2–3</span>，G<sup>-</sup> 菌 pI 为 <span class="cloze">pH 4–5</span>），故中性/弱碱性环境中带负电荷，易与碱性染料结合。</li>
+                <li><strong>半透性：</strong>细胞壁和细胞膜允许小分子营养物质通过。</li>
+                <li><strong>菌体内高渗透压：</strong>内含高浓度营养物质与无机盐（5–25 atm）。</li>
+              </ol>
+            </li>
+          </ul>
+          <span class="source-tag">课件 07-细菌学 S87-88</span>
+        </div>
+      </section>
+
+      <!-- 知识点 2：细菌生长繁殖条件与厌氧机制 -->
+      <section class="kp-card" id="kp-m02-2" data-kp-id="m02-kp2" data-level="master" data-priority="both" data-source-type="slide">
+        <div class="kp-header">
+          <div class="kp-title-wrap">
+            <h2>2. 细菌生长繁殖的四大条件及专性厌氧菌厌氧机制</h2>
+            <div class="kp-badges">
+              <span class="badge badge-master">掌握</span>
+              <span class="badge badge-key">重点</span>
+              <span class="badge badge-hard">难点</span>
+              <span class="badge badge-slide">课件原文</span>
+            </div>
+          </div>
+        </div>
+        <div class="kp-body">
+          <h3>（1）细菌生长繁殖的四大必备条件</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>生长条件</th>
+                  <th>核心参数与代表特例（必背）</th>
+                  <th>临床与实验意义</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>① 充足的营养物质</strong></td>
+                  <td>水、碳源、氮源、无机盐及<span class="cloze">生长因子</span>（某些细菌必需，且据此划分营养类型）</td>
+                  <td>病原菌多寄居人体吸收营养，属寄生菌</td>
+                </tr>
+                <tr>
+                  <td><strong>② 合适的 pH</strong></td>
+                  <td>多数细菌最适 <span class="cloze">pH 7.2–7.6（约 7.4）</span>；<br>特例：<strong>结核分枝杆菌</strong>最适 <span class="cloze">pH 6.5–6.8</span>；<strong>霍乱弧菌</strong>最适 <span class="cloze">pH 8.4–9.2</span></td>
+                  <td>强酸强碱可杀菌；配制常规培养基 pH 7.4；玻璃器皿/导管可用酸碱浸泡杀菌</td>
+                </tr>
+                <tr>
+                  <td><strong>③ 适宜的温度</strong></td>
+                  <td>多数病原菌最适温度为 <span class="cloze">37℃</span></td>
+                  <td><strong>低温抑菌</strong>（菌种保存），<strong>高温杀菌</strong>（灭菌消毒）</td>
+                </tr>
+                <tr>
+                  <td><strong>④ 必要的气体环境</strong></td>
+                  <td>CO<sub>2</sub>（部分菌需 <span class="cloze">5% CO<sub>2</sub></span>）与 O<sub>2</sub>（按需氧不同分 4 类）</td>
+                  <td>指导培养箱气体条件选择</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>（2）按对氧气要求划分的四类细菌</h3>
+          <ul>
+            <li><strong>专性需氧菌：</strong>必须在有氧环境下生长，如<span class="cloze">结核分枝杆菌</span>。</li>
+            <li><strong>微需氧菌：</strong>在低氧（约 5% O<sub>2</sub>）环境下生长最好，如<span class="cloze">幽门螺杆菌</span>。</li>
+            <li><strong>兼性厌氧菌：</strong>有氧、无氧环境均可生长，<strong>大多数病原菌</strong>属此类。</li>
+            <li><strong>专性厌氧菌：</strong>只能在无氧环境下生长，有氧时死亡，如<span class="cloze">破伤风梭菌</span>、产气荚膜梭菌。</li>
+          </ul>
+
+          <h3>（3）专性厌氧菌厌氧生长机制（高频简答）</h3>
+          <div class="callout callout-mnemonic">
+            <span class="callout-title">💡 一句话速记：缺呼吸酶被“饿死”，缺解毒酶被“毒死”</span>
+            <ol>
+              <li><strong>缺乏氧化还原电势（Eh）高的呼吸酶：</strong>缺乏<span class="cloze">细胞色素和细胞色素氧化酶</span>，在有氧条件下无法完成呼吸链电子传递产能（被“饿死”）。</li>
+              <li><strong>缺乏分解有毒氧基团的酶：</strong>缺乏<span class="cloze">超氧化物歧化酶（SOD）、过氧化氢酶（触酶）和过氧化物酶</span>，无法清除有氧代谢产生的超氧阴离子自由基（O<sub>2</sub><sup>-</sup>）和过氧化氢（H<sub>2</sub>O<sub>2</sub>），导致细胞受损死亡（被“毒死”）：
+                <ul>
+                  <li>2O<sub>2</sub><sup>-</sup> + 2H<sup>+</sup> —(SOD)→ H<sub>2</sub>O<sub>2</sub> + O<sub>2</sub>（清除 O<sub>2</sub><sup>-</sup>）</li>
+                  <li>2H<sub>2</sub>O<sub>2</sub> —(过氧化氢酶)→ 2H<sub>2</sub>O + O<sub>2</sub>（清除 H<sub>2</sub>O<sub>2</sub>）</li>
+                  <li>H<sub>2</sub>O<sub>2</sub> + AH<sub>2</sub> —(过氧化物酶)→ 2H<sub>2</sub>O + A（有机物）</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+          <span class="source-tag">课件 07-细菌学 S89-91, S113</span>
+        </div>
+      </section>
+
+      <!-- 知识点 3：细菌繁殖规律与生长曲线 -->
+      <section class="kp-card" id="kp-m02-3" data-kp-id="m02-kp3" data-level="familiar" data-priority="key" data-source-type="slide">
+        <div class="kp-header">
+          <div class="kp-title-wrap">
+            <h2>3. 细菌个体繁殖方式与群体生长曲线</h2>
+            <div class="kp-badges">
+              <span class="badge badge-familiar">熟悉</span>
+              <span class="badge badge-key">重点</span>
+              <span class="badge badge-slide">课件原文</span>
+            </div>
+          </div>
+        </div>
+        <div class="kp-body">
+          <h3>（1）个体生长繁殖：无性二分裂与代时</h3>
+          <ul>
+            <li><strong>繁殖方式：</strong><span class="cloze">无性二分裂法</span>（球菌可沿一个或多个平面分裂，形成双/链/葡萄/四联/八叠排列）。</li>
+            <li><strong>代时（细菌分裂数量倍增所需时间）：</strong>
+              <ul>
+                <li><strong>大多数细菌：</strong><span class="cloze">20–30 分钟</span>一代。</li>
+                <li><strong>极快特例——产气荚膜梭菌：</strong>仅 <span class="cloze">8 分钟</span>一代，引起组织坏死、气性坏疽，感染扩散极快，临床须快速处理！</li>
+                <li><strong>极慢特例——结核分枝杆菌：</strong><span class="cloze">18–20 小时</span>一代，分离培养需 <strong>2–3 周</strong>，易致诊断延迟！</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h3>（2）群体生长繁殖：细菌生长曲线四期特征</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>生长时期</th>
+                  <th>时间参考</th>
+                  <th>核心生物学特征</th>
+                  <th>实验与临床意义</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>迟缓期</strong></td>
+                  <td>1–4 h</td>
+                  <td>适应新环境阶段，菌体增大、代谢活跃、合成酶系，活菌数不增</td>
+                  <td>适应阶段</td>
+                </tr>
+                <tr>
+                  <td><strong>对数期</strong></td>
+                  <td><span class="cloze">8–18 h</span></td>
+                  <td>快速指数生长，细菌<strong>形态、染色性、生理活性均最典型</strong></td>
+                  <td><span class="cloze">观察、鉴定和研究细菌（含药敏试验）的最佳时期</span>（采用）</td>
+                </tr>
+                <tr>
+                  <td><strong>稳定期</strong></td>
+                  <td>约 18–36 h</td>
+                  <td>营养耗尽、代谢产物堆积，繁殖速度减慢，新生菌数 ≈ 死亡菌数；活菌数维持最高水平</td>
+                  <td>细菌产生<span class="cloze">芽胞、抗生素、外毒素</span>的重要时期</td>
+                </tr>
+                <tr>
+                  <td><strong>衰亡期</strong></td>
+                  <td>&gt;36 h</td>
+                  <td>死亡菌数显著增加，活菌数急剧下降，细菌出现<span class="cloze">形态改变、染色改变</span>甚至自溶</td>
+                  <td>研究细菌时<strong>尽量避免选用</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <figure class="figure-card">
+            <img src="../md/assets/07-xijunxue/s95_img1.png" alt="细菌不同生长期的特征与意义" loading="lazy">
+            <figcaption>图 8-1 细菌群体生长曲线四期特征及实验选用原则（对数期最典型、稳定期产芽胞/抗生素/外毒素）。<span class="source-tag">课件 07-细菌学 S95</span></figcaption>
+          </figure>
+          <span class="source-tag">课件 07-细菌学 S92-95</span>
+        </div>
+      </section>
+
+      <!-- 知识点 4：细菌分解代谢与三大生化反应 -->
+      <section class="kp-card" id="kp-m02-4" data-kp-id="m02-kp4" data-level="master" data-priority="key" data-source-type="slide">
+        <div class="kp-header">
+          <div class="kp-title-wrap">
+            <h2>4. 分解代谢产物与三大经典生化反应</h2>
+            <div class="kp-badges">
+              <span class="badge badge-master">掌握</span>
+              <span class="badge badge-key">重点</span>
+              <span class="badge badge-slide">课件原文</span>
+            </div>
+          </div>
+        </div>
+        <div class="kp-body">
+          <p>
+            <strong>细菌生化反应：</strong>检测细菌对各种基质的代谢作用及代谢产物，借以区别和鉴别细菌种类的生化试验。不同细菌酶系不同，对营养物质分解能力及产物各异。
+            <span class="source-tag">课件 07-细菌学 S96-100</span>
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>生化试验</th>
+                  <th>分解底物</th>
+                  <th>反应原理与指示剂/试剂</th>
+                  <th>结果判定与典型代表菌</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>糖发酵试验</strong></td>
+                  <td>各种糖类（如葡萄糖、乳糖）</td>
+                  <td>细菌分解糖产酸使酸碱指示剂变色：<strong>酚红</strong>（酸黄、碱红）或<strong>溴甲酚紫</strong>（酸黄、碱紫蓝）；倒立小试管收集气体</td>
+                  <td><strong>—</strong> 不产酸不产气；<strong>+</strong> 产酸不产气；<strong>⊕</strong> 产酸产气。<br>• 葡萄糖：伤寒沙门菌（+）、大肠杆菌（⊕）<br>• <span class="cloze">乳糖发酵</span>：痢疾杆菌（—）、大肠杆菌（⊕）<br>• <strong>临床意义：</strong>初筛肠道致病菌（一般不发酵乳糖，—）与非致病菌（多发酵乳糖产酸产气，⊕）</td>
+                </tr>
+                <tr>
+                  <td><strong>吲哚试验<br>(I 试验)</strong></td>
+                  <td><span class="cloze">色氨酸</span></td>
+                  <td>某些细菌含色氨酸酶，分解色氨酸产生无色吲哚；滴加 5–10 滴<span class="cloze">柯氏试剂</span>后生成<strong>玫瑰吲哚</strong></td>
+                  <td>液面出现<span class="cloze">玫瑰红色环</span>为阳性（+）。<br>• 大肠杆菌（<strong>+</strong>） vs 产气杆菌（<strong>—</strong>）</td>
+                </tr>
+                <tr>
+                  <td><strong>硫化氢试验<br>(H<sub>2</sub>S 试验)</strong></td>
+                  <td><span class="cloze">含硫氨基酸</span></td>
+                  <td>分解含硫氨基酸产生 H<sub>2</sub>S，与培养基中 <span class="cloze">Fe<sup>2+</sup> 或 Pb<sup>2+</sup></span> 结合生成硫化亚铁或硫化铅</td>
+                  <td>产生<span class="cloze">黑色沉淀</span>为阳性（+）。<br>• 变形杆菌（<strong>+</strong>）、乙型副伤寒沙门菌（<strong>+</strong>） vs 大肠杆菌（<strong>—</strong>）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="figure-grid">
+            <figure class="figure-card">
+              <img src="../md/assets/07-xijunxue/s98_img1.jpg" alt="乳糖发酵试验（溴甲酚紫）" loading="lazy">
+              <figcaption>图 8-2 乳糖发酵试验（溴甲酚紫指示剂）：产酸产气变黄有气泡（⊕，多为肠道非致病菌）vs 不变色无气泡（—，肠道致病菌）。<span class="source-tag">课件 07-细菌学 S98</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <img src="../md/assets/07-xijunxue/s99_img1.jpg" alt="吲哚试验结果" loading="lazy">
+              <figcaption>图 8-3 吲哚试验：加柯氏试剂后出现玫瑰红环为阳性（大肠杆菌 +，产气杆菌 —）。<span class="source-tag">课件 07-细菌学 S99</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <img src="../md/assets/07-xijunxue/s100_img1.jpg" alt="硫化氢试验结果" loading="lazy">
+              <figcaption>图 8-4 H<sub>2</sub>S 试验：生成黑色沉淀为阳性（变形杆菌、乙型副伤寒沙门菌 +；大肠杆菌 —）。<span class="source-tag">课件 07-细菌学 S100</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 知识点 5：细菌六大合成代谢产物 -->
+      <section class="kp-card" id="kp-m02-5" data-kp-id="m02-kp5" data-level="master" data-priority="key" data-source-type="slide">
+        <div class="kp-header">
+          <div class="kp-title-wrap">
+            <h2>5. 细菌的六大合成代谢产物（重点：热原质）</h2>
+            <div class="kp-badges">
+              <span class="badge badge-master">掌握</span>
+              <span class="badge badge-key">重点</span>
+              <span class="badge badge-slide">课件原文</span>
+            </div>
+          </div>
+        </div>
+        <div class="kp-body">
+          <p>细菌可合成 6 类具有重要医学意义的代谢产物（口诀：<strong>“热毒色抗细维”</strong>）：</p>
+          <ol>
+            <li><strong>热原质（pyrogen，致热原）：</strong>细菌合成的注入人体或动物体内能引起发热反应的物质。其化学本质即<span class="cloze">革兰阴性菌细胞壁的脂多糖（LPS）</span>。
+              <ul>
+                <li><strong>核心特点：</strong>① <span class="cloze">耐高温</span>，<strong>高压蒸汽灭菌法无法破坏</strong>；② 极易污染器皿与注射用药物，引起临床<strong>输液反应</strong>。</li>
+              </ul>
+            </li>
+            <li><strong>毒素与侵袭性酶：</strong>外毒素、内毒素；卵磷脂酶等侵袭性酶（参与细菌致病）。</li>
+            <li><strong>色素：</strong>有助于细菌鉴别，分两类：
+              <ul>
+                <li><strong>水溶性色素：</strong>可扩散至培养基中，如<span class="cloze">铜绿假单胞菌</span>产生的亮绿色水溶性色素。</li>
+                <li><strong>脂溶性色素：</strong>不溶于水、仅菌落着色，如<span class="cloze">腐生葡萄球菌</span>产生的柠檬色脂溶性色素。</li>
+              </ul>
+            </li>
+            <li><strong>抗生素：</strong>能抑制或杀死某些其他微生物或肿瘤细胞的物质。细菌产生的较少，如<span class="cloze">多黏菌素</span>（注：多数临床抗生素由放线菌和真菌产生）。</li>
+            <li><strong>细菌素：</strong>某些菌株产生的一类具有抗菌作用的<span class="cloze">蛋白质</span>（作用谱窄，可用于细菌分型）。</li>
+            <li><strong>维生素：</strong>如肠道大肠杆菌可合成<span class="cloze">维生素 B<sub>6</sub>、B<sub>12</sub>、K</span> 等供人体利用。</li>
+          </ol>
+
+          <div class="figure-grid">
+            <figure class="figure-card">
+              <img src="../md/assets/07-xijunxue/s103_img1.jpg" alt="铜绿假单胞菌水溶性色素" loading="lazy">
+              <figcaption>图 8-5 铜绿假单胞菌产生的亮绿色水溶性色素（扩散染绿整个培养基）。<span class="source-tag">课件 07-细菌学 S103</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <img src="../md/assets/07-xijunxue/s103_img2.jpg" alt="腐生葡萄球菌脂溶性色素" loading="lazy">
+              <figcaption>图 8-6 腐生葡萄球菌产生的柠檬色脂溶性色素（仅菌落着色，培养基不着色）。<span class="source-tag">课件 07-细菌学 S103</span></figcaption>
+            </figure>
+          </div>
+          <span class="source-tag">课件 07-细菌学 S101-103</span>
+        </div>
+      </section>
+
+      <!-- 知识点 6：细菌人工培养与分类命名 -->
+      <section class="kp-card" id="kp-m02-6" data-kp-id="m02-kp6" data-level="know" data-priority="normal" data-source-type="slide">
+        <div class="kp-header">
+          <div class="kp-title-wrap">
+            <h2>6. 细菌的人工培养、分类层次与双名法</h2>
+            <div class="kp-badges">
+              <span class="badge badge-know">了解</span>
+              <span class="badge badge-slide">课件原文</span>
+            </div>
+          </div>
+        </div>
+        <div class="kp-body">
+          <h3>（1）培养基分类、接种方法与生长现象</h3>
+          <p>
+            <strong>培养基（culture medium）：</strong>人工配制专供微生物生长繁殖的混合营养物制品，常规配制 pH 7.2–7.6，37℃ 通气培养。按物理状态分为<strong>液体、半固体、固体</strong>培养基；按用途分为<strong>基础、营养、选择、鉴别</strong>培养基。
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>培养基类型</th>
+                  <th>常用接种方法</th>
+                  <th>典型生长现象与用途</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>液体培养基</strong></td>
+                  <td>接种环直接接种</td>
+                  <td><span class="cloze">表面生长（菌膜）、沉淀生长、混浊生长</span>；用于增菌</td>
+                </tr>
+                <tr>
+                  <td><strong>半固体培养基</strong></td>
+                  <td><span class="cloze">穿刺接种</span></td>
+                  <td>观察穿刺线：<span class="cloze">动力（+）沿穿刺线向四周扩散模糊</span>，动力（—）仅沿穿刺线清晰生长；用于观察鞭毛动力及保存菌种</td>
+                </tr>
+                <tr>
+                  <td><strong>固体培养基</strong></td>
+                  <td><span class="cloze">划线接种</span></td>
+                  <td>观察<strong>菌落</strong>（单个细菌分裂繁殖成肉眼可见的细菌集团）或<strong>菌苔</strong>；用于分离纯化菌株</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="figure-grid">
+            <figure class="figure-card">
+              <img src="../md/assets/07-xijunxue/s107_img1.jpg" alt="液体培养基三种生长方式" loading="lazy">
+              <figcaption>图 8-7 液体培养基上的三种生长方式：表面生长、沉淀生长与混浊生长。<span class="source-tag">课件 07-细菌学 S107</span></figcaption>
+            </figure>
+            <figure class="figure-card">
+              <img src="../md/assets/07-xijunxue/s109_img1.jpg" alt="固体培养基上的单个菌落" loading="lazy">
+              <figcaption>图 8-8 固体培养基上划线分离获得的单个菌落（colony）。<span class="source-tag">课件 07-细菌学 S109</span></figcaption>
+            </figure>
+          </div>
+
+          <h3>（2）细菌分类层次与拉丁双名法</h3>
+          <ul>
+            <li><strong>分类层次：</strong>界、门、纲、目、科、属、种。<span class="cloze">种（species）</span>是细菌分类的基本单位；种下按微小差异分<strong>型</strong>（如据 O 抗原和 H 抗原分血清型，例：肠出血型大肠埃希菌 <span class="cloze">O157:H7</span>）；来源不同的同种细菌称<strong>株</strong>（大肠杆菌 ATCC25922 为标准质控菌株；BL21、JM109 等为工程菌株）。</li>
+            <li><strong>拉丁双名法：</strong>
+              <ul>
+                <li><strong>拉丁/英文学名：</strong><span class="cloze">属名在前（首字母大写、名词），种名在后（小写、形容词）</span>，如 <em>Mycobacterium tuberculosis</em>、<em>Escherichia coli</em>（<em>E. coli</em>）。</li>
+                <li><strong>中文学名：</strong><span class="cloze">种名在前，属名在后</span>，如结核分枝杆菌、大肠埃希菌（俗名：结核杆菌、大肠杆菌）。</li>
+              </ul>
+            </li>
+          </ul>
+          <span class="source-tag">课件 07-细菌学 S104-112</span>
+        </div>
+      </section>
+
+      <!-- 易错点辨析 -->
+      <section class="pitfall-section" id="pitfalls">
+        <h2>⚠️ 本章高频易错点与辨析</h2>
+
+        <div class="pitfall-box">
+          <div class="pitfall-title">易错点 1：把“抗毒素”误当成细菌的合成代谢产物</div>
+          <div class="pitfall-wrong"><strong>❌ 常见误区：</strong>看到“毒素”和“抗毒素”长得像，误以为抗毒素也是细菌合成的。</div>
+          <div class="pitfall-right"><strong>✅ 正确结论：</strong>细菌合成代谢产物共 6 类（热原质、毒素与侵袭性酶、色素、抗生素、细菌素、维生素），不包括<span class="cloze">抗毒素</span>！抗毒素是<strong>机体（或马等动物）针对外毒素产生的特异性抗体（免疫球蛋白）</strong>。<span class="source-tag">课件 07-细菌学 S101-102, S116</span></div>
+        </div>
+
+        <div class="pitfall-box">
+          <div class="pitfall-title">易错点 2：误以为高压蒸汽灭菌能彻底破坏热原质</div>
+          <div class="pitfall-wrong"><strong>❌ 常见误区：</strong>高压蒸汽灭菌连芽胞都能杀死，所以也能清除注射液中的热原质。</div>
+          <div class="pitfall-right"><strong>✅ 正确结论：</strong>热原质的本质是 G<sup>-</sup> 菌细胞壁的<strong>脂多糖（LPS）</strong>，极其耐高温，<span class="cloze">高压蒸汽灭菌法无法破坏热原质</span>！注射液若被热原质污染，即便灭菌无活菌仍会引起输液发热反应。<span class="source-tag">课件 07-细菌学 S101</span></div>
+        </div>
+
+        <div class="pitfall-box">
+          <div class="pitfall-title">易错点 3：混淆对数期与稳定期的核心考点</div>
+          <div class="pitfall-wrong"><strong>❌ 常见误区：</strong>认为对数期既用于形态研究又大量产生芽胞、抗生素和外毒素。</div>
+          <div class="pitfall-right"><strong>✅ 正确结论：</strong><strong>对数期（8–18 h）</strong>形态、染色、生理活性最典型，是<strong>研究鉴定与药敏试验的最佳时期</strong>；<strong>稳定期</strong>才是细菌产生<strong>芽胞、抗生素、外毒素</strong>的主要时期。<span class="source-tag">课件 07-细菌学 S94-95, S115</span></div>
+        </div>
+
+        <div class="pitfall-box">
+          <div class="pitfall-title">易错点 4：混淆肠道致病菌与非致病菌的乳糖发酵试验结果</div>
+          <div class="pitfall-wrong"><strong>❌ 常见误区：</strong>以为致病菌代谢更强，所以乳糖发酵阳性（产酸产气）的是致病菌。</div>
+          <div class="pitfall-right"><strong>✅ 正确结论：</strong>恰恰相反！在肠道杆菌初筛中，<span class="cloze">发酵乳糖产酸产气（⊕）多为非致病菌</span>（如普通大肠杆菌），<span class="cloze">不发酵乳糖（—）多为致病菌</span>（如痢疾杆菌、伤寒沙门菌）。<span class="source-tag">课件 07-细菌学 S97-98</span></div>
+        </div>
+
+        <div class="pitfall-box">
+          <div class="pitfall-title">易错点 5：混淆结核分枝杆菌与霍乱弧菌的最适 pH 及代时</div>
+          <div class="pitfall-wrong"><strong>❌ 常见误区：</strong>记混偏酸与偏碱代表菌，或错记结核分枝杆菌代时为 20–30 分钟。</div>
+          <div class="pitfall-right"><strong>✅ 正确结论：</strong>大多数菌最适 pH 7.2–7.6（约 7.4）；<strong>结核分枝杆菌</strong>偏酸（<strong>pH 6.5–6.8</strong>），专性需氧，代时极慢（<strong>18–20 小时</strong>，培养需 2–3 周）；<strong>霍乱弧菌</strong>喜碱（<strong>pH 8.4–9.2</strong>）；产气荚膜梭菌代时最快（8 分钟）。<span class="source-tag">课件 07-细菌学 S89-90, S93</span></div>
+        </div>
+
+        <div class="pitfall-box">
+          <div class="pitfall-title">易错点 6：混淆细菌双名法的中英文词序</div>
+          <div class="pitfall-wrong"><strong>❌ 常见误区：</strong>以为英文学名与中文学名都是“属名在前、种名在后”。</div>
+          <div class="pitfall-right"><strong>✅ 正确结论：</strong>拉丁/英文名是<strong>属名在前（大写）、种名在后（小写）</strong>（<em>Escherichia coli</em>）；中文学名相反，是<strong>种名在前、属名在后</strong>（大肠埃希菌）。<span class="source-tag">课件 07-细菌学 S112</span></div>
+        </div>
+      </section>
+
+      <!-- 交互自测题库 -->
+      <section class="quiz-section" id="quiz">
+        <h2>📝 本章交互自测题库（含课件原题与高频考点）</h2>
+
+        <!-- 课件 S116 原题 8 -->
+        <div class="quiz-item" data-quiz-id="m02-q1" data-type="single" data-answer="E">
+          <div class="quiz-question">1.【课件 S116 原题】下列不属于细菌的合成代谢产物的是（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 色素</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 维生素</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 抗生素</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 内外毒素</button>
+            <button type="button" class="quiz-opt" data-val="E">E. 抗毒素</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：E。</strong>细菌的 6 大合成代谢产物为热原质、毒素与侵袭性酶、色素、抗生素、细菌素、维生素。抗毒素是机体针对外毒素产生的特异性抗体，并非细菌代谢产物。<span class="source-tag">课件 07-细菌学 S101-102, S116</span>
+          </div>
+        </div>
+
+        <!-- 课件 S115 改编单选 -->
+        <div class="quiz-item" data-quiz-id="m02-q2" data-type="single" data-answer="B">
+          <div class="quiz-question">2.【课件 S115 原题改编】研究细菌的典型形态、染色性及生理活性的最佳时期，以及细菌产生芽胞、抗生素和外毒素的主要时期分别是（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 迟缓期；对数期</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 对数期；稳定期</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 稳定期；衰亡期</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 对数期；衰亡期</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：B。</strong>对数期（8–18 h）细菌形态染色与生理活性最典型，是研究细菌的最佳时期；稳定期繁殖速度减慢，是产生芽胞、抗生素和外毒素的重要时期。<span class="source-tag">课件 07-细菌学 S94-95, S115</span>
+          </div>
+        </div>
+
+        <!-- 课件 S116 改编：热原质 -->
+        <div class="quiz-item" data-quiz-id="m02-q3" data-type="single" data-answer="C">
+          <div class="quiz-question">3.【课件 S116 原题改编】关于细菌热原质（pyrogen）的描述，正确的是（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 其化学本质为革兰阳性菌分泌的外毒素蛋白</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 对热极不稳定，高压蒸汽灭菌即可彻底破坏</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 本质为革兰阴性菌细胞壁脂多糖（LPS），高压蒸汽灭菌无法破坏</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 注入人体后主要引起低体温反应</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：C。</strong>热原质本质即 G<sup>-</sup> 菌细胞壁的脂多糖（LPS），耐高温、高压蒸汽灭菌无法破坏，易污染器皿与药物引起输液发热反应。<span class="source-tag">课件 07-细菌学 S101, S116</span>
+          </div>
+        </div>
+
+        <!-- 生化反应底物 -->
+        <div class="quiz-item" data-quiz-id="m02-q4" data-type="single" data-answer="A">
+          <div class="quiz-question">4.【课件 S116 原题改编】吲哚试验和硫化氢（H<sub>2</sub>S）试验检测细菌分解的底物分别是（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 色氨酸；含硫氨基酸</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 乳糖；色氨酸</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 含硫氨基酸；色氨酸</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 葡萄糖；硫酸盐</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：A。</strong>吲哚试验检测细菌分解色氨酸产吲哚（加柯氏试剂显玫瑰红）；H<sub>2</sub>S 试验检测细菌分解含硫氨基酸产 H<sub>2</sub>S（遇 Fe<sup>2+</sup>/Pb<sup>2+</sup> 生成黑色沉淀）。<span class="source-tag">课件 07-细菌学 S99-100, S116</span>
+          </div>
+        </div>
+
+        <!-- 细菌生长 pH 与温度 -->
+        <div class="quiz-item" data-quiz-id="m02-q5" data-type="single" data-answer="D">
+          <div class="quiz-question">5. 多数病原菌生长的最适 pH 和最适温度分别是（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. pH 6.5–6.8；25℃</button>
+            <button type="button" class="quiz-opt" data-val="B">B. pH 8.4–9.2；37℃</button>
+            <button type="button" class="quiz-opt" data-val="C">C. pH 5.0–6.0；42℃</button>
+            <button type="button" class="quiz-opt" data-val="D">D. pH 7.2–7.6（约 7.4）；37℃</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：D。</strong>多数细菌最适 pH 为 7.2–7.6（约 7.4），最适温度 37℃；结核分枝杆菌最适 pH 6.5–6.8，霍乱弧菌最适 pH 8.4–9.2。<span class="source-tag">课件 07-细菌学 S89-90, S104, S115</span>
+          </div>
+        </div>
+
+        <!-- 气体分类 -->
+        <div class="quiz-item" data-quiz-id="m02-q6" data-type="single" data-answer="B">
+          <div class="quiz-question">6. 按对氧气的要求分类，结核分枝杆菌、幽门螺杆菌和破伤风梭菌依次属于（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 兼性厌氧菌、专性需氧菌、微需氧菌</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 专性需氧菌、微需氧菌、专性厌氧菌</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 专性需氧菌、专性厌氧菌、微需氧菌</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 微需氧菌、兼性厌氧菌、专性厌氧菌</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：B。</strong>结核分枝杆菌为专性需氧菌，幽门螺杆菌为微需氧菌，破伤风梭菌为专性厌氧菌，大多数细菌为兼性厌氧菌。<span class="source-tag">课件 07-细菌学 S90</span>
+          </div>
+        </div>
+
+        <!-- 代时 -->
+        <div class="quiz-item" data-quiz-id="m02-q7" data-type="single" data-answer="C">
+          <div class="quiz-question">7. 关于细菌个体繁殖方式和代时的叙述，错误的是（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 细菌以无性二分裂方式繁殖</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 多数细菌代时为 20–30 分钟</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 结核分枝杆菌代时约 8 分钟，感染扩散极快</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 结核分枝杆菌代时为 18–20 小时，分离培养需 2–3 周</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：C。</strong>代时仅 8 分钟、引起气性坏疽且扩散极快的是<strong>产气荚膜梭菌</strong>；结核分枝杆菌代时长达 18–20 小时。<span class="source-tag">课件 07-细菌学 S92-93</span>
+          </div>
+        </div>
+
+        <!-- 多选：厌氧菌缺乏的酶 -->
+        <div class="quiz-item" data-quiz-id="m02-q8" data-type="multi" data-answer="A,B,C,D">
+          <div class="quiz-question">8. 专性厌氧菌在有氧条件下不能生长，主要是因为其缺乏下列哪些酶？（多选）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 细胞色素和细胞色素氧化酶</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 超氧化物歧化酶（SOD）</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 过氧化氢酶（触酶）</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 过氧化物酶</button>
+            <button type="button" class="quiz-opt" data-val="E">E. DNA 螺旋酶</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：A, B, C, D。</strong>专性厌氧菌一缺高氧化还原电势的呼吸酶（细胞色素、细胞色素氧化酶），二缺清除有毒氧基团的 SOD、过氧化氢酶和过氧化物酶。<span class="source-tag">课件 07-细菌学 S91</span>
+          </div>
+        </div>
+
+        <!-- 乳糖发酵与色素 -->
+        <div class="quiz-item" data-quiz-id="m02-q9" data-type="single" data-answer="A">
+          <div class="quiz-question">9. 利用乳糖发酵试验初步鉴别肠道杆菌时，下列判定正确的是（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 产酸产气（⊕）多为非致病菌，不产酸不产气（—）多为致病菌</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 产酸产气（⊕）多为致病菌，不产酸不产气（—）多为非致病菌</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 痢疾杆菌能发酵乳糖产酸产气</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 溴甲酚紫在酸性条件下呈紫蓝色</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：A。</strong>乳糖发酵试验中，大肠杆菌（非致病代表）产酸产气（⊕），痢疾杆菌（致病菌）不发酵乳糖（—）；溴甲酚紫酸性呈黄色、碱性呈紫蓝色。<span class="source-tag">课件 07-细菌学 S97-98</span>
+          </div>
+        </div>
+
+        <!-- 培养基与命名 -->
+        <div class="quiz-item" data-quiz-id="m02-q10" data-type="single" data-answer="B">
+          <div class="quiz-question">10. 关于细菌人工培养和分类命名的叙述，正确的是（ ）</div>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" data-val="A">A. 观察细菌有无鞭毛动力应首选固体培养基划线接种</button>
+            <button type="button" class="quiz-opt" data-val="B">B. 种是细菌分类的基本单位，O157:H7 是按 O 抗原和 H 抗原划分的大肠埃希菌血清型</button>
+            <button type="button" class="quiz-opt" data-val="C">C. 拉丁双名法中种名在前且大写，属名在后且小写</button>
+            <button type="button" class="quiz-opt" data-val="D">D. 铜绿假单胞菌产生的亮绿色色素为脂溶性色素</button>
+          </div>
+          <div class="quiz-feedback">
+            <strong>答案：B。</strong>观察动力用半固体培养基穿刺接种（A 错）；拉丁学名属名在前大写、种名在后小写（C 错）；铜绿假单胞菌产生水溶性亮绿色色素（D 错）。<span class="source-tag">课件 07-细菌学 S103, S106-112</span>
+          </div>
+        </div>
+
+        <!-- 课件 S114 想一想 QA -->
+        <div class="quiz-item" data-quiz-id="m02-q11" data-type="qa">
+          <div class="quiz-question">11.【课件 S114 想一想】专性厌氧菌为何不能在有氧条件下生存？</div>
+          <div class="quiz-feedback">
+            <strong>参考答案：</strong>
+            ① <strong>缺乏高氧化还原电势（Eh）的呼吸酶：</strong>缺乏细胞色素和细胞色素氧化酶，有氧条件下不能进行呼吸产能（被“饿死”）；<br>
+            ② <strong>缺乏分解有毒氧基团的酶：</strong>缺乏超氧化物歧化酶（SOD）、过氧化氢酶（触酶）和过氧化物酶，无法清除有氧代谢生成的 O<sub>2</sub><sup>-</sup> 和 H<sub>2</sub>O<sub>2</sub> 等毒性自由基，致使菌体受损死亡（被“毒死”）。<span class="source-tag">课件 07-细菌学 S91, S114</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 考前 3 分钟速记 -->
+      <section class="cram-section" id="cram">
+        <h2>⚡ 考前 3 分钟速记</h2>
+        <ul class="cram-list">
+          <li><strong>四大生长条件：</strong>营养（水/碳/氮/无机盐/生长因子）、pH（多数 <strong>7.2–7.6</strong>，结核 6.5–6.8，霍乱 8.4–9.2）、温度（<strong>37℃</strong>）、气体（5% CO<sub>2</sub> + 氧四类）。</li>
+          <li><strong>氧气四类代表：</strong>专性需氧（<strong>结核分枝杆菌</strong>）、微需氧（<strong>幽门螺杆菌</strong>）、兼性厌氧（大多数菌）、专性厌氧（<strong>破伤风梭菌</strong>）。</li>
+          <li><strong>厌氧机制两缺：</strong>缺<strong>细胞色素及氧化酶</strong>（饿死）+ 缺 <strong>SOD/过氧化氢酶/过氧化物酶</strong>（毒死）。</li>
+          <li><strong>二分裂与代时：</strong>多数 <strong>20–30 min</strong>；产气荚膜梭菌 <strong>8 min</strong>；结核分枝杆菌 <strong>18–20 h</strong>（培养 2–3 周）。</li>
+          <li><strong>生长曲线两核心期：</strong><strong>对数期（8–18 h）</strong>形态活性最典型，研究首选；<strong>稳定期</strong>产芽胞、抗生素、外毒素。</li>
+          <li><strong>三大生化反应：</strong>糖发酵（乳糖⊕多非致病，—多致病）；吲哚（<strong>色氨酸</strong> + 柯氏试剂 → 玫瑰红，大肠+）；H<sub>2</sub>S（<strong>含硫氨基酸</strong> + Fe<sup>2+</sup>/Pb<sup>2+</sup> → 黑沉淀，变形/乙副伤寒+）。</li>
+          <li><strong>六大合成产物（热毒色抗细维）：</strong>热原质即 <strong>G<sup>-</sup> LPS</strong>（高压蒸汽灭菌破坏不了）；注意<strong>抗毒素不是</strong>细菌产物！</li>
+          <li><strong>双名法：</strong>英文<strong>属大前、种小后</strong>；中文<strong>种前、属后</strong>；基本单位为<strong>种</strong>。</li>
+        </ul>
+      </section>
+
+      <nav id="chapter-pager" class="chapter-pager"></nav>
+    </div>
+  </main>
+
+  <script src="assets/nav-data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> 本仓库的最终复习资料已整合迁移至统一仓库：**[Amia0427/medical-exam-review](https://github.com/Amia0427/medical-exam-review)**（对应目录：[$subpath](https://github.com/Amia0427/medical-exam-review/tree/main/pathogenic-biology)）。
+> 本仓库已归档为只读状态，仅作历史备份与原始素材留存。
+
+---
+
 # 病原生物学期末复习资料
 
 本项目包含病原生物学期末复习手册、原始课件 Markdown、图片资源及导出的静态复习网站。
